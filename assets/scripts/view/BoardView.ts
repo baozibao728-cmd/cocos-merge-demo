@@ -165,7 +165,7 @@ export class BoardView {
         const n = this.views.get(uid);
         if (!n) return;
         this.views.delete(uid);
-        this.itemPool.put(n);
+        if (!this.itemPool.put(n)) n.destroy(); // 池子满了才真的销毁
     }
 
     private updateBadges(n: Node, piece: Piece): void {
@@ -322,7 +322,7 @@ export class BoardView {
             const ang = (Math.PI * 2 * i) / 6;
             const to = new Vec3(p.x + Math.cos(ang) * this.cell * 0.7, p.y + Math.sin(ang) * this.cell * 0.7, 0);
             tween(s).to(0.35, { position: to, scale: new Vec3(0.4, 0.4, 1) }, { easing: 'quadOut' }).start();
-            tween(op).delay(0.15).to(0.2, { opacity: 0 }).call(() => this.fxPool.put(s)).start();
+            tween(op).delay(0.15).to(0.2, { opacity: 0 }).call(() => { if (!this.fxPool.put(s)) s.destroy(); }).start();
         }
     }
 
@@ -353,7 +353,7 @@ export class BoardView {
             this.views.delete(uid);
             n.setParent(this.fx);
             tween(n).stop();
-            const done = () => this.itemPool.put(n);
+            const done = () => { if (!this.itemPool.put(n)) n.destroy(); };
             if (target) {
                 const to = itemsT.convertToNodeSpaceAR(target.getWorldPosition(new Vec3()));
                 tween(n).to(0.35, { position: to, scale: new Vec3(0.5, 0.5, 1) }, { easing: 'quadIn' }).call(done).start();
