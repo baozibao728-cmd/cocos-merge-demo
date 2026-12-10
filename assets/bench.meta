@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "73b940f5-5063-46ec-b0ec-2ca90e07ac7e",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "bench",
+    "priority": 1,
+    "bundleConfigID": "bench_sub"
+  }
+}

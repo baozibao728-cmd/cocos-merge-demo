@@ -1,0 +1,10 @@
+{
+  "name": "cocos-merge-demo",
+  "uuid": "5d2c8a40-7b1e-4c3a-9f60-2e8d1b7a4c11",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "scripts": {
+    "test": "node --import ./tests/register-ts.mjs --test tests/"
+  }
+}

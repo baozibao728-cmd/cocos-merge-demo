@@ -1,0 +1,219 @@
+{
+ "env": {
+  "machine": "MacBook Pro, Apple M2 Max, macOS 26.6",
+  "browser": "Google Chrome 158 headless (HeadlessChrome/158.0.0.0)",
+  "viewport": "430x860 CSS px, DPR 2",
+  "build": "Cocos Creator 3.8.8 web-mobile, debug=false",
+  "date": "2026-12-11"
+ },
+ "runs": {
+  "single0_dc1": {
+   "bench": "drawcall",
+   "tex": "single",
+   "dynamicAtlas": false,
+   "boardItems": 63,
+   "fullScreen": {
+    "min": 95,
+    "max": 95,
+    "avg": 95
+   },
+   "boardOnly": {
+    "min": 71,
+    "max": 71,
+    "avg": 71
+   },
+   "nodes": 413
+  },
+  "single0_dc2": {
+   "bench": "drawcall",
+   "tex": "single",
+   "dynamicAtlas": false,
+   "boardItems": 63,
+   "fullScreen": {
+    "min": 95,
+    "max": 95,
+    "avg": 95
+   },
+   "boardOnly": {
+    "min": 71,
+    "max": 71,
+    "avg": 71
+   },
+   "nodes": 413
+  },
+  "single1_dc1": {
+   "bench": "drawcall",
+   "tex": "single",
+   "dynamicAtlas": true,
+   "boardItems": 63,
+   "fullScreen": {
+    "min": 18,
+    "max": 18,
+    "avg": 18
+   },
+   "boardOnly": {
+    "min": 1,
+    "max": 1,
+    "avg": 1
+   },
+   "nodes": 413
+  },
+  "single1_dc2": {
+   "bench": "drawcall",
+   "tex": "single",
+   "dynamicAtlas": true,
+   "boardItems": 63,
+   "fullScreen": {
+    "min": 18,
+    "max": 18,
+    "avg": 18
+   },
+   "boardOnly": {
+    "min": 1,
+    "max": 1,
+    "avg": 1
+   },
+   "nodes": 413
+  },
+  "atlas0_dc1": {
+   "bench": "drawcall",
+   "tex": "atlas",
+   "dynamicAtlas": false,
+   "boardItems": 63,
+   "fullScreen": {
+    "min": 18,
+    "max": 18,
+    "avg": 18
+   },
+   "boardOnly": {
+    "min": 1,
+    "max": 1,
+    "avg": 1
+   },
+   "nodes": 413
+  },
+  "atlas0_dc2": {
+   "bench": "drawcall",
+   "tex": "atlas",
+   "dynamicAtlas": false,
+   "boardItems": 63,
+   "fullScreen": {
+    "min": 18,
+    "max": 18,
+    "avg": 18
+   },
+   "boardOnly": {
+    "min": 1,
+    "max": 1,
+    "avg": 1
+   },
+   "nodes": 413
+  },
+  "atlas1_dc1": {
+   "bench": "drawcall",
+   "tex": "atlas",
+   "dynamicAtlas": true,
+   "boardItems": 63,
+   "fullScreen": {
+    "min": 18,
+    "max": 18,
+    "avg": 18
+   },
+   "boardOnly": {
+    "min": 1,
+    "max": 1,
+    "avg": 1
+   },
+   "nodes": 413
+  },
+  "atlas1_dc2": {
+   "bench": "drawcall",
+   "tex": "atlas",
+   "dynamicAtlas": true,
+   "boardItems": 63,
+   "fullScreen": {
+    "min": 18,
+    "max": 18,
+    "avg": 18
+   },
+   "boardOnly": {
+    "min": 1,
+    "max": 1,
+    "avg": 1
+   },
+   "nodes": 413
+  },
+  "pool_new_1": {
+   "bench": "pool",
+   "mode": "new",
+   "perFrame": 200,
+   "frames": 300,
+   "avgMs": 4.44,
+   "p50Ms": 4.4,
+   "p95Ms": 4.8,
+   "maxMs": 9.7,
+   "nodesCreated": 72000,
+   "heapDeltaMB": -5.56
+  },
+  "pool_new_2": {
+   "bench": "pool",
+   "mode": "new",
+   "perFrame": 200,
+   "frames": 300,
+   "avgMs": 4.29,
+   "p50Ms": 4.2,
+   "p95Ms": 4.8,
+   "maxMs": 9.8,
+   "nodesCreated": 72000,
+   "heapDeltaMB": 12.12
+  },
+  "pool_new_3": {
+   "bench": "pool",
+   "mode": "new",
+   "perFrame": 200,
+   "frames": 300,
+   "avgMs": 4.37,
+   "p50Ms": 4.3,
+   "p95Ms": 4.9,
+   "maxMs": 10,
+   "nodesCreated": 72000,
+   "heapDeltaMB": -4.21
+  },
+  "pool_pool_1": {
+   "bench": "pool",
+   "mode": "pool",
+   "perFrame": 200,
+   "frames": 300,
+   "avgMs": 2.41,
+   "p50Ms": 2.4,
+   "p95Ms": 2.7,
+   "maxMs": 3,
+   "nodesCreated": 200,
+   "heapDeltaMB": 0.32
+  },
+  "pool_pool_2": {
+   "bench": "pool",
+   "mode": "pool",
+   "perFrame": 200,
+   "frames": 300,
+   "avgMs": 2.5,
+   "p50Ms": 2.5,
+   "p95Ms": 2.8,
+   "maxMs": 3.1,
+   "nodesCreated": 200,
+   "heapDeltaMB": 3.26
+  },
+  "pool_pool_3": {
+   "bench": "pool",
+   "mode": "pool",
+   "perFrame": 200,
+   "frames": 300,
+   "avgMs": 2.65,
+   "p50Ms": 2.6,
+   "p95Ms": 2.8,
+   "maxMs": 3,
+   "nodesCreated": 200,
+   "heapDeltaMB": 3.34
+  }
+ }
+}

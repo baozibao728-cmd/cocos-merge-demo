@@ -1,0 +1,289 @@
+[
+ {
+  "name": "bake_1",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a golden wheat ear with two small leaves.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "bake_2",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a small burlap flour sack tied with string, a little flour on top, a wheat emblem printed on it.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "bake_3",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a soft round ball of bread dough dusted with flour.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "bake_4",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a round golden bread bun with sesame seeds.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "bake_5",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a flaky golden croissant.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "bake_6",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a slice of strawberry cream shortcake with a whole strawberry on top.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "bake_7",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a grand three-tier pink celebration cake with strawberries, cream swirls and a pink bow, on a gold cake stand.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "cream_1",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a tiny white milk-cream jug with a pink rim.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "cream_2",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a pink scalloped bowl full of fluffy whipped cream.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "cream_3",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a wobbly caramel pudding with whipped cream and a cherry on a small plate.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "cream_4",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a single-scoop vanilla ice cream cone.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "cream_5",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a double-scoop ice cream cone, strawberry and mint scoops, with rainbow sprinkles.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "cream_6",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: an ice cream sundae in a glass cup with chocolate, strawberry and vanilla scoops, a cherry and two wafer sticks.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "cream_7",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a fantasy ice cream castle with pink soft-serve towers, waffle walls and little flags.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "choco_1",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a cocoa pod cut open showing cocoa beans, with a green leaf.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "choco_2",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a small pile of chocolate chips.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "choco_3",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a chocolate bar with a few square pieces.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "choco_4",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a pink box with four assorted chocolate truffle bonbons.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "choco_5",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a chocolate glazed donut with chopped nuts.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "choco_6",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a fancy dark chocolate gift box tied with a cream satin ribbon bow and a gold seal.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "choco_7",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a three-tier chocolate fountain in a cream bowl with strawberries and marshmallows.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "gen_oven",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a cute pastel pink and cream retro mini oven with gold knobs and a pink gingham towel, warm glow inside showing muffins.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "gen_cream",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a cute mint green and cream retro soft-serve ice cream machine with a pink swirl cone on top.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "gen_choco",
+  "prompt": "Cute casual mobile game icon in the same art style as the reference sheet: soft hand-painted 2.5D, simple rounded chunky shapes, soft warm-brown outline, gentle cel shading with one glossy highlight, pastel friendly colors, cute and simple, NOT photorealistic. Single object, centered, filling about 88% of a square canvas, three-quarter front view. Output a PNG with a fully transparent background (real alpha channel). No ground shadow, no text, no frame, no background. The object: a round glass candy jar full of chocolate pieces with a pink bow and a gold lid.",
+  "refs": [
+   "art-src/concept/dessert_items.png"
+  ]
+ },
+ {
+  "name": "cus_bunny",
+  "prompt": "Cute chibi animal character bust portrait (head and shoulders, front view, happy expression) for a casual mobile game, soft hand-painted 2.5D style matching the reference picture, rounded shapes, soft warm-brown outline, pastel colors, big shiny eyes. Original character. Output a PNG with a fully transparent background (real alpha channel). No text, no frame, no background. The character: a white bunny with a pink bow on one ear.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "cus_bear",
+  "prompt": "Cute chibi animal character bust portrait (head and shoulders, front view, happy expression) for a casual mobile game, soft hand-painted 2.5D style matching the reference picture, rounded shapes, soft warm-brown outline, pastel colors, big shiny eyes. Original character. Output a PNG with a fully transparent background (real alpha channel). No text, no frame, no background. The character: a fluffy white polar bear cub wearing a tiny blue chef neckerchief.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "cus_penguin",
+  "prompt": "Cute chibi animal character bust portrait (head and shoulders, front view, happy expression) for a casual mobile game, soft hand-painted 2.5D style matching the reference picture, rounded shapes, soft warm-brown outline, pastel colors, big shiny eyes. Original character. Output a PNG with a fully transparent background (real alpha channel). No text, no frame, no background. The character: a little penguin wearing a mint green striped scarf.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "cus_cat",
+  "prompt": "Cute chibi animal character bust portrait (head and shoulders, front view, happy expression) for a casual mobile game, soft hand-painted 2.5D style matching the reference picture, rounded shapes, soft warm-brown outline, pastel colors, big shiny eyes. Original character. Output a PNG with a fully transparent background (real alpha channel). No text, no frame, no background. The character: an orange tabby kitten wearing a red beret.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "cus_hamster",
+  "prompt": "Cute chibi animal character bust portrait (head and shoulders, front view, happy expression) for a casual mobile game, soft hand-painted 2.5D style matching the reference picture, rounded shapes, soft warm-brown outline, pastel colors, big shiny eyes. Original character. Output a PNG with a fully transparent background (real alpha channel). No text, no frame, no background. The character: a round golden hamster with rosy cheeks holding a tiny cookie.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "cus_lamb",
+  "prompt": "Cute chibi animal character bust portrait (head and shoulders, front view, happy expression) for a casual mobile game, soft hand-painted 2.5D style matching the reference picture, rounded shapes, soft warm-brown outline, pastel colors, big shiny eyes. Original character. Output a PNG with a fully transparent background (real alpha channel). No text, no frame, no background. The character: a fluffy cream lamb with a small golden bell collar.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_energy",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a yellow lightning bolt with an orange outline.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_coin",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a shiny gold coin with a tiny embossed cupcake.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_gem",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a glossy pink heart-shaped gem.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_star",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a plump golden star.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_bag",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a pink and white striped tote bag with a small heart.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_gear",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a round mint green settings gear button with a cream center.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_gift",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a pink gift box with a white ribbon bow.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_hand",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a cartoon white glove hand with the index finger pointing straight up, other fingers curled.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_clock",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a small mint green alarm clock.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "ic_sparkle",
+  "prompt": "Cute casual mobile game UI icon, soft hand-painted 2.5D style matching the reference picture, simple rounded chunky shape, soft outline, glossy highlight. Single object centered filling about 85% of a square canvas. Output a PNG with a fully transparent background (real alpha channel). No text, no numbers, no background. The icon: a four-pointed white and pale yellow sparkle star with a soft glow.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ },
+ {
+  "name": "bg_cloud",
+  "prompt": "Vertical 9:16 mobile game background illustration with NO user interface elements: pastel sky with soft fluffy pink and lilac clouds. At the very top center, the front of a cute small dessert shop floating on a cloud: pink and white striped awning, warm lights, a glass display of cakes, potted flowers. A small hot air balloon on the far left and a faint rainbow on the right. The middle and lower 80% of the picture are calm soft clouds and sky with little detail (a game board will cover it). Soft hand-painted 2.5D casual game art, matching the reference picture's palette. No characters, no text, no logo, no frame.",
+  "refs": [
+   "art-src/concept/dessert_cloud.png"
+  ]
+ }
+]
